@@ -14,17 +14,13 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
-    <PackageReference Include="Microsoft.Testing.Extensions.Fakes" Version="18.10.0" />
     <PackageReference Include="MSTest" Version="4.5.3" />
+    <PackageReference Include="NSubstitute" Version="6.2.0" />
     <PackageReference Include="Shouldly" Version="4.3.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\Application\Mustang.Application.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="Fakes\Mustang.Domain.fakes" />
   </ItemGroup>
 
 </Project>

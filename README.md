@@ -34,7 +34,7 @@ dotnet sln add tests/Domain.UnitTests
 
 dotnet new mstest --framework net11.0 --output tests/Application.UnitTests --name Mustang.Application.UnitTests
 dotnet add tests/Application.UnitTests package Microsoft.Extensions.TimeProvider.Testing
-dotnet add tests/Application.UnitTests package Microsoft.Testing.Extensions.Fakes
+dotnet add tests/Application.UnitTests package NSubstitute
 dotnet add tests/Application.UnitTests reference src/Application
 dotnet sln add tests/Application.UnitTests
 
