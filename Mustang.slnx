@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Domain/">
+    <Project Path="src/Domain/Mustang.Domain.csproj" />
+    <Project Path="tests/Domain.UnitTests/Mustang.Domain.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/src/Application/">
+    <Project Path="src/Application/Mustang.Application.csproj" />
+    <Project Path="tests/Application.FunctionalTests/Mustang.Application.FunctionalTests.csproj" />
+    <Project Path="tests/Application.UnitTests/Mustang.Application.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="src/Infrastructure/Mustang.Infrastructure.csproj" />
+    <Project Path="tests/Infrastructure.IntegrationTests/Mustang.Infrastructure.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

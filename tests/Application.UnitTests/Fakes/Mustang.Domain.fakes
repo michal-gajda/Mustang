@@ -1,0 +1,10 @@
+<Fakes xmlns="http://schemas.microsoft.com/fakes/2011/">
+  <Assembly Name="Mustang.Domain" />
+  <StubGeneration>
+    <Clear />
+    <Add FullName="Mustang.Domain.Interfaces" />
+  </StubGeneration>
+  <ShimGeneration>
+    <Clear />
+  </ShimGeneration>
+</Fakes>
